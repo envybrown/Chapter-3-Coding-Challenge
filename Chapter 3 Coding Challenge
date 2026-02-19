@@ -1,0 +1,42 @@
+
+#include <iostream>
+#include <cmath>
+using namespace std;
+
+int main()
+{
+    //car expense variables 
+    float loan=0;
+    float insurance=0; 
+    float gas=0;
+    float tires=0;
+    float maintenance=0;
+    
+    //user defines variables 
+    cout<<"How much is each car expense (monthly)?";
+   
+    cout<<"\n\nLoans: ";
+    cin>>loan;
+    
+    cout<<"Insurance: ";
+    cin>>insurance;
+    
+    cout<<"Gas: ";
+    cin>>gas;
+    
+    cout<<"Tires: ";
+    cin>>tires;
+    
+    cout<<"Maintenance: ";
+    cin>>maintenance;
+    
+    //program calculates monthly and annual expense
+    float monthly=loan+insurance+gas+tires+maintenance;
+    float annually=monthly*12;
+
+    //outputs expenses
+    cout<<"\nYou spend $"<<monthly<<" monthly \nand $";
+    cout<<annually<<" annually.";
+    
+    return 0;
+}
